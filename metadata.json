@@ -1,0 +1,6 @@
+{
+  "name": "MisinfoReason",
+  "description": "An explainable misinformation detection system combining transformer NLU, evidence retrieval, and Monte Carlo Dropout uncertainty estimation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
