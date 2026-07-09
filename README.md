@@ -4,7 +4,7 @@
 
 This contains everything you need to run your app locally.
 
-View your app in AI Studio: https://ai.studio/apps/b050144d-4b04-4522-945d-928619d6c73e
+View your app in AI Studio: https://misinforeason-393571418955.asia-southeast1.run.app
 
 ## Run Locally
 
